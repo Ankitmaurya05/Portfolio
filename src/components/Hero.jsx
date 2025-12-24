@@ -77,10 +77,17 @@ const Hero = () => {
           </button>
 
           {/* Download Resume */}
-          <button className="px-8 py-3 border border-indigo-600 text-indigo-600 hover:bg-indigo-600 hover:text-white rounded-lg font-semibold text-lg flex items-center gap-2 transition transform hover:scale-105">
-            <span className="text-xl">⬇️</span>
-            Download Resume
-          </button>
+          <a
+            href="https://drive.google.com/uc?export=download&id=FILE_ID"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <button className="px-8 py-3 border border-indigo-600 text-indigo-600 hover:bg-indigo-600 hover:text-white rounded-lg font-semibold text-lg flex items-center gap-2 transition transform hover:scale-105">
+              <span className="text-xl">⬇️</span>
+              Download Resume
+            </button>
+          </a>
+
         </div>
       </div>
 
