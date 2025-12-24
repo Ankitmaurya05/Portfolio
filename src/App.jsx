@@ -1,16 +1,24 @@
-import './App.css'
-import AllRouts from './Comonent/AllRouts'
-import Navbar from './Comonent/Navbar'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import Index from "./pages/Index";
+import NotFound from "./pages/NotFound";
 
+const queryClient = new QueryClient();
 
-function App() {
-
+const App = () => {
   return (
-    <div className='Maindiv'>
-      <Navbar/>
-      <AllRouts/>
-    </div>
-  )
-}
+    <QueryClientProvider client={queryClient}>
+      <div className="min-h-screen bg-gray-50 text-gray-900">
+        <BrowserRouter>
+          <Routes>
+            <Route path="/" element={<Index />} />
+            {/* Add all custom routes above the catch-all "*" route */}
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </BrowserRouter>
+      </div>
+    </QueryClientProvider>
+  );
+};
 
-export default App
+export default App;
