@@ -78,7 +78,7 @@ const Hero = () => {
 
           {/* Download Resume */}
           <a
-            href="https://drive.google.com/uc?export=download&id=FILE_ID"
+            href="https://drive.google.com/file/d/1cpcnV6_cDiwuX_xy5r7Js6B5gzbjCiiT/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
           >
